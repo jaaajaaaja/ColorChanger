@@ -66,7 +66,6 @@ fun ColorSliders(modifier: Modifier = Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        // Color preview column
         Column(
             modifier = Modifier
                 .fillMaxWidth()
